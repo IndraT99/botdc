@@ -1,0 +1,6 @@
+discord.py
+yt-dlp
+motor
+python-dotenv
+requests
+beautifulsoup4
